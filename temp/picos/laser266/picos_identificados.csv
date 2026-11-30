@@ -1,0 +1,76 @@
+classe,pico_nm,intensidade,especie,nist_nm,desvio_nm
+Arabica,279.53,60115.973,Mg II,279.553,0.025
+Arabica,280.23,45043.672,Mg II,280.271,0.038
+Arabica,383.17,69130.481,não identificado,,
+Arabica,383.81,88377.812,não identificado,,
+Arabica,387.03,78086.583,não identificado,,
+Arabica,388.23,99434.575,CN (banda molecular),388.34,0.107
+Arabica,393.33,335904.453,Ca II,393.366,0.037
+Arabica,396.81,239484.149,Ca II,396.847,0.042
+Arabica,422.65,200093.944,Ca I,422.673,0.019
+Arabica,488.17,91825.794,não identificado,,
+Arabica,512.83,97873.472,não identificado,,
+Arabica,516.49,123614.357,C2 (banda Swan),516.52,0.028
+Arabica,517.28,143748.176,Mg I,517.268,0.008
+Arabica,518.34,205244.138,Mg I,518.36,0.017
+Arabica,527.05,84055.102,não identificado,,
+Arabica,558.87,95791.041,Ca I,558.876,0.01
+Arabica,589.0,114361.033636518,Na I,588.995,0.006
+Arabica,612.28,96653.323,Ca I,612.222,0.063
+Arabica,616.27,103977.023,Ca I,616.217,0.051
+Arabica,656.37,117750.984,H I (H-alfa),656.279,0.089
+Arabica,693.87,45193.169624865135,não identificado,,
+Arabica,766.37,1202167.467,K I,766.49,0.118
+Arabica,769.84,1034457.027,K I,769.896,0.06
+Arabica,777.23,65860.22,O I,777.194,0.04
+Arabica,780.0,52057.219,Rb I,780.027,0.03
+Adulterado,279.53,51209.28833333333,Mg II,279.553,0.025
+Adulterado,383.81,75641.17166666666,não identificado,,
+Adulterado,387.03,66088.985,não identificado,,
+Adulterado,388.23,84046.11333333333,CN (banda molecular),388.34,0.107
+Adulterado,393.33,350154.815,Ca II,393.366,0.037
+Adulterado,396.81,254373.03,Ca II,396.847,0.042
+Adulterado,422.65,218309.44166666668,Ca I,422.673,0.019
+Adulterado,430.2,45107.92166666667,não identificado,,
+Adulterado,488.17,82868.065,não identificado,,
+Adulterado,516.49,103622.92166666666,C2 (banda Swan),516.52,0.028
+Adulterado,517.28,122693.63,Mg I,517.268,0.008
+Adulterado,518.34,179589.67333333334,Mg I,518.36,0.017
+Adulterado,527.05,83210.56,não identificado,,
+Adulterado,558.87,103766.68,Ca I,558.876,0.01
+Adulterado,559.43,77846.475,não identificado,,
+Adulterado,589.0,142013.3226951746,Na I,588.995,0.006
+Adulterado,589.6,107045.02877585025,Na I,589.592,0.006
+Adulterado,612.28,96268.935,Ca I,612.222,0.063
+Adulterado,616.27,111111.91333333333,Ca I,616.217,0.051
+Adulterado,643.94,68564.49833333334,Ca I,643.907,0.033
+Adulterado,656.37,97586.41333333333,H I (H-alfa),656.279,0.089
+Adulterado,766.37,1123009.58,K I,766.49,0.118
+Adulterado,769.84,980981.38,K I,769.896,0.06
+Adulterado,777.23,52870.525,O I,777.194,0.04
+Adulterado,779.89,51594.388333333336,Rb I,780.027,0.136
+Robusta,279.53,61759.054,Mg II,279.553,0.025
+Robusta,383.81,92039.944,não identificado,,
+Robusta,387.03,81293.47,não identificado,,
+Robusta,388.23,103067.158,CN (banda molecular),388.34,0.107
+Robusta,393.33,438849.914,Ca II,393.366,0.037
+Robusta,396.81,315927.386,Ca II,396.847,0.042
+Robusta,422.65,251073.218,Ca I,422.673,0.019
+Robusta,488.17,101702.786,não identificado,,
+Robusta,512.83,100824.378,não identificado,,
+Robusta,516.49,122277.772,C2 (banda Swan),516.52,0.028
+Robusta,517.28,151381.504,Mg I,517.268,0.008
+Robusta,518.34,207596.388,Mg I,518.36,0.017
+Robusta,527.05,102948.844,não identificado,,
+Robusta,558.87,119570.066,Ca I,558.876,0.01
+Robusta,559.49,92421.318,não identificado,,
+Robusta,589.0,230284.296921874,Na I,588.995,0.006
+Robusta,589.6,171362.82903118408,Na I,589.592,0.006
+Robusta,612.28,116077.85,Ca I,612.222,0.063
+Robusta,616.27,128312.758,Ca I,616.217,0.051
+Robusta,644.0,83402.34,Ca I,643.907,0.091
+Robusta,656.37,132732.786,H I (H-alfa),656.279,0.089
+Robusta,693.87,53762.45534362213,não identificado,,
+Robusta,766.37,1290102.946,K I,766.49,0.118
+Robusta,769.84,1119248.968,K I,769.896,0.06
+Robusta,777.23,77581.956,O I,777.194,0.04
