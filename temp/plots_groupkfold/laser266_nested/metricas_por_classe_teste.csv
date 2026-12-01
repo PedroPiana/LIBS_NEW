@@ -1,0 +1,4 @@
+;precisao;sensibilidade;f1;n_espectros
+Arabica;1,0;1,0;1,0;100
+Adulterado;1,0;1,0;1,0;100
+Robusta;1,0;1,0;1,0;100

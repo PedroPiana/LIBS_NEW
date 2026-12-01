@@ -8,6 +8,57 @@ from typing import Any, Iterable
 
 
 
+def classification_metrics(y_true, y_pred, labels, display_labels=None) -> dict[str, Any]:
+    """Acuracia, acuracia balanceada e precisao/sensibilidade/F1 por classe.
+
+    Sensibilidade (recall) = acertos da classe / total real da classe.
+    Precisao = acertos da classe / total predito como a classe.
+    Acuracia balanceada = media das sensibilidades das classes.
+    """
+    from sklearn.metrics import (
+        accuracy_score,
+        balanced_accuracy_score,
+        precision_recall_fscore_support,
+    )
+
+    labels = [str(label) for label in labels]
+    names = list(display_labels) if display_labels is not None else labels
+    precision, recall, f1, support = precision_recall_fscore_support(
+        y_true, y_pred, labels=labels, zero_division=0
+    )
+
+    return {
+        "accuracy": float(accuracy_score(y_true, y_pred)),
+        "balanced_accuracy": float(balanced_accuracy_score(y_true, y_pred)),
+        "per_class": {
+            name: {
+                "precision": float(p),
+                "recall": float(r),
+                "f1": float(f),
+                "support": int(s),
+            }
+            for name, p, r, f, s in zip(names, precision, recall, f1, support)
+        },
+    }
+
+
+def per_class_table(metrics: dict[str, Any]):
+    """DataFrame com precisao, sensibilidade, F1 e suporte de cada classe."""
+    import pandas as pd
+
+    table = pd.DataFrame(metrics["per_class"]).T
+    table = table.rename(
+        columns={
+            "precision": "precisao",
+            "recall": "sensibilidade",
+            "f1": "f1",
+            "support": "n_espectros",
+        }
+    )
+    table["n_espectros"] = table["n_espectros"].astype(int)
+    return table
+
+
 def compute_confusion_matrix(y_true, y_pred):
     from sklearn.metrics import confusion_matrix
 
@@ -122,7 +173,9 @@ def plot_ranking(
 
 __all__ = [
     "build_pipeline_summary",
+    "classification_metrics",
     "compute_confusion_matrix",
+    "per_class_table",
     "plot_ranking",
     "save_confusion_matrix_plot",
     "save_consolidated_summary",
