@@ -1,0 +1,689 @@
+%%%% REFERÊNCIAS
+%%
+%% Conjunto padronizado de elementos descritivos retirados de um documento, que permite sua identificação individual.
+%%
+%% Cada entrada no arquivo BibTeX segue um formato padrão. Este formato muda ligeiramente baseado no tipo de entrada, mas a sintaxe
+%% continua a mesma.
+%%
+%% O rótulo de cada entrada não pode conter caracteres especiais, acentuados ou cedilha.
+%%
+%% A formatação do texto no campo "AUTHOR" deve obedecer algumas regras:
+%%   - Acento agudo:        "á = {\'a}".
+%%   - Acento crase:        "à = {\`a}".
+%%   - Acento til:          "ã = {\~a}".
+%%   - Acento circunflexo:  "ê = {\^e}".
+%%   - Acento trema:        "ü = {\"u}".
+%%   - Acento na letra i:   "í = {\'\i}".
+%%   - Cedilha:             "ç = {\c{c}}".
+%%   - Sobrenome composto:  "Santos, Filho, Jos{\'e} C. S.; da Silva, Erivanildo Lopes".
+%%   - Nome de organização: "{\mbox IONA Technologies PLC}".
+%%
+%% A formatação do texto no campo "TITLE" deve obedecer algumas regras (também válidas para o texto no campo "AUTHOR"):
+%%   - MAIÚSCULAS: "REAL = {REAL}".
+%%   - Minúsculas: "real = {real}".
+%%   - CamelCase:  "Real = {R}eal".
+
+%% TIPOS DE ENTRADA
+%%
+%% Ao inserir uma referência no banco de dados, a primeira coisa a decidir é o tipo de entrada. Existem vários tipos de entrada, mas
+%% não são completas, porém são suficientes para o BibTeX fornecer entradas para lidar com praticamente qualquer tipo de referência
+%% razoavelmente bem.
+
+%% ARTICLE - Um artigo de um jornal ou revista.
+%%   - Campos requeridos: AUTHOR, TITLE, JOURNAL e YEAR.
+%%   - Campos opcionais: VOLUME, NUMBER, PAGES, MONTH e NOTE.
+
+% SEBRAE. Entenda a importância da normalização para o seu negócio. Normas técnicas. 8 jan. 2016. Disponível em: http://www.sebrae.com.br/sites/PortalSebrae/artigos/entenda-a-importancia-da-normalizacao-para-o-seu-negocio. Acesso em: 11 mar. 2025. (Modelo de referência: material disponível na Internet).
+
+%% ======================================================================
+
+
+%\ ref_cafe_1
+@article{Alresawum2017,
+  author  = {Y. Alresawum and Y. G. M. Kongbonga and H. Ghalila and S. Lahmar and A. V. Gholap},
+  title   = {Laser induced breakdown spectroscopy ({LIBS}) coupled with multivariate chemometric method for characterization and quality control of coffee},
+  journal = {Chemistry and Materials Research},
+  volume  = {9},
+  number  = {9},
+  pages = {},
+  year    = {2017}
+}
+
+%\ ref_cafe_2
+@incollection{Farah2012,
+  author    = {Farah, Adriana},
+  title     = {Coffee constituents},
+  booktitle = {Coffee: emerging health effects and disease prevention},
+  editor    = {Chu, Yi-Fang},
+  publisher = {IFT Press; Wiley-Blackwell},
+  address   = {Ames},
+  year      = {2012},
+  pages     = {21--58}
+}
+
+%\ ref_cafe_3
+@article{Ribeiro2024,
+  title   = {Discrimination of maize transgenic and non-transgenic varieties by laser induced spectroscopy ({LIBS}) and machine learning algorithms},
+journal = {Microchemical Journal},
+volume = {203},
+pages = {110898},
+year = {2024},
+issn = {0026-265X},
+doi = {https://doi.org/10.1016/j.microc.2024.110898},
+url = {https://www.sciencedirect.com/science/article/pii/S0026265X24010105},
+author = {Ribeiro, Matheus Cicero and Jader Cabral and Gustavo Nicolodelli and Giorgio S. Senesi and Anderson R.L. Caires and Daniel A. Gonçalves and Carlos Menegatti and Débora Milori and Cícero Cena and Bruno Marangoni},
+}
+
+%\ flores_libs
+@article{Manzoor2025,
+title = {A machine learning assisted approach to classify rose species and varieties with laser induced breakdown spectroscopy},
+journal = {Analytica Chimica Acta},
+volume = {1373},
+pages = {344489},
+year = {2025},
+issn = {0003-2670},
+doi = {https://doi.org/10.1016/j.aca.2025.344489},
+url = {https://www.sciencedirect.com/science/article/pii/S0003267025008839},
+author = {Maryam Manzoor and Muhammad Faheem and Muhammad Nadeem and Guljan Shreen and Faisal Hayat and Adnan Younis and Yasir Jamil},
+
+}
+
+//Laser induced breakdown spectroscopy methods and applications_ A comprehensive review
+@article{Shah2020,
+title = {Laser induced breakdown spectroscopy methods and applications: A comprehensive review},
+journal = {Radiation Physics and Chemistry},
+volume = {170},
+pages = {108666},
+year = {2020},
+issn = {0969-806X},
+doi = {https://doi.org/10.1016/j.radphyschem.2019.108666},
+url = {https://www.sciencedirect.com/science/article/pii/S0969806X1931343X},
+author = {Shah, Syed Kifayat Hussain and Javed Iqbal and Pervaiz Ahmad and Mayeen Uddin Khandaker and Sirajul Haq and Muhammad Naeem},
+
+}
+
+//Analytical approaches for food authentication using LIBS fingerprinting
+@article{Shin2023,
+title = {Analytical approaches for food authentication using {LIBS} fingerprinting},
+journal = {Spectrochimica Acta Part B: Atomic Spectroscopy},
+volume = {205},
+pages = {106693},
+year = {2023},
+issn = {0584-8547},
+doi = {https://doi.org/10.1016/j.sab.2023.106693},
+url = {https://www.sciencedirect.com/science/article/pii/S0584854723000800},
+author = {Sungho Shin and Xi Wu and Valery Patsekin and Iyll-Joon Doh and Euiwon Bae and J. Paul Robinson and Bartek Rajwa},
+
+}
+Moll2025
+% Food Frontiers
+@article{Moll2025,
+author = {Moll, Vanessa and Beć, Krzysztof B. and Handle, Lara and Huck, Christian W.},
+title = {Authentication of \textit{{Coffea arabica}}: Comparative Multispectral Discrimination by {NIR} and {UV–Vis} Spectroscopy Aided by Artificial Neural Networks and Data Fusion},
+journal = {Food Frontiers},
+volume = {6},
+number = {2},
+pages = {763-774},
+keywords = {commercial Arabica coffee, handheld near-infrared (NIR), machine learning, multispectral approach, on-site analysis, rapid discrimination},
+doi = {https://doi.org/10.1002/fft2.529},
+url = {https://iadns.onlinelibrary.wiley.com/doi/abs/10.1002/fft2.529},
+eprint = {https://iadns.onlinelibrary.wiley.com/doi/pdf/10.1002/fft2.529},
+year = {2025}
+}
+
+
+
+//arabicaxrobusta
+@article{knysak_2017,
+  author  = {D. Knysak},
+  title = {Volatile compounds profiles in unroasted \textit{{Coffea arabica}} and \textit{{Coffea canephora}} beans from different countries},
+  journal = {Food Science and Technology},
+  volume  = {37},
+  number  = {3},
+  pages   = {444--448},
+  year    = {2017},
+  doi     = {https://doi.org/10.1590/1678-457X.19216},
+}
+
+// Baqueta
+@article{BAQUETA,
+title = {A novel and sustainable analytical strategy to control the origin and mitigate the fake coffee from \textit{{Coffea canephora}} in Brazil},
+journal = {Food Control},
+volume = {181},
+pages = {111750},
+year = {2026},
+issn = {0956-7135},
+doi = {https://doi.org/10.1016/j.foodcont.2025.111750},
+url = {https://www.sciencedirect.com/science/article/pii/S095671352500619X},
+author = {Michel Rocha Baqueta and Paulo Henrique Gonçalves Dias Diniz and Venancio Ferreira {de Moraes Neto} and Enrique Anastácio Alves and Patrícia Valderrama and Juliana Azevedo Lima Pallone},
+keywords = {Food fraud, One-class classification, Discriminant analysis, Vibrational spectroscopy, Specialty robusta, Specialty conilon},
+
+}
+
+//schneider e cleverson
+@inproceedings{11218284,
+  author  = {de Souza Teixeira, A. and G. Pontes and R. Schneider and C. Busso and O. F. Silva and A. M. de Souza and G. Nicolodelli},
+  title   = {Laser Induced Breakdown Spectroscopy for Evaluation of Nutrients and Adulterants in Roasted and Ground Coffee},
+  booktitle = {2025 SBFoton International Optics and Photonics Conference (SBFoton IOPC)},
+  pages   = {1--3},
+  year    = {2025},
+  doi     = {10.1109/SBFotonIOPC66433.2025.11218284},
+}
+
+// e-waste
+@article{e-waste,
+title = {{AI}-enabled spectral classification of plastic resins from {E}-waste via laser-induced breakdown spectroscopy for advanced sorting applications},
+journal = {Resources, Conservation and Recycling},
+volume = {226},
+pages = {108660},
+year = {2026},
+issn = {0921-3449},
+doi = {https://doi.org/10.1016/j.resconrec.2025.108660},
+url = {https://www.sciencedirect.com/science/article/pii/S0921344925005373},
+author = {Pallab Das and Qiang Zeng and Jean-Baptiste Sirven and Jong-Min Lee and Jean-Christophe P. Gabriel},
+keywords = {Laser-Induced Breakdown Spectroscopy (LIBS), Machine Learning, Plastic Sorting, E-waste Plastics, Circular Economy, Neural Network (NN-MLP)},
+
+}
+
+// fluorescense
+@article{DANKOWSKA,
+title = {Quantification of \textit{{Coffea arabica}} and \textit{{Coffea canephora}} var. robusta concentration in blends by means of synchronous fluorescence and {UV-Vis} spectroscopies},
+journal = {Talanta},
+volume = {172},
+pages = {215-220},
+year = {2017},
+issn = {0039-9140},
+doi = {https://doi.org/10.1016/j.talanta.2017.05.036},
+url = {https://www.sciencedirect.com/science/article/pii/S0039914017305556},
+author = {A. Dankowska and A. Domaga{\l}a and W. Kowalewski},
+keywords = {Food fraud, Coffee authenticity, Fluorescence spectroscopy, UV-Vis spectroscopy, Data fusion, Multivariate data analysis},
+
+}
+
+// infrared spectroscopy
+@article{KEMSLEY,
+title = {Discrimination between \textit{{Coffea arabica}} and \textit{{Coffea canephora}} variant robusta beans using infrared spectroscopy},
+journal = {Food Chemistry},
+volume = {54},
+number = {3},
+pages = {321-326},
+year = {1995},
+issn = {0308-8146},
+doi = {https://doi.org/10.1016/0308-8146(95)00030-M},
+url = {https://www.sciencedirect.com/science/article/pii/030881469500030M},
+author = {E. K. Kemsley and S. Ruault and R. H. Wilson},
+
+}
+
+// metodo diferente
+@Article{Konieczka,
+AUTHOR = {Konieczka, Pawel Piotr and Aliaño-González, María José and Ferreiro-González, Marta and Barbero, Gerardo F. and Palma, Miguel},
+TITLE = {Characterization of Arabica and Robusta Coffees by Ion Mobility Sum Spectrum},
+JOURNAL = {Sensors},
+VOLUME = {20},
+YEAR = {2020},
+NUMBER = {11},
+ARTICLE-NUMBER = {3123},
+PAGES = {3123},
+URL = {https://www.mdpi.com/1424-8220/20/11/3123},
+PubMedID = {32486481},
+ISSN = {1424-8220},
+
+DOI = {10.3390/s20113123}
+}
+
+// ph_solo
+@Article{Chen,
+author ="Chen, Tingting and Men, Jing and Zhao, Mingjing and Zhang, Tianlong and Li, Hua",
+title  ="The spectral fusion of laser-induced breakdown spectroscopy ({LIBS}) and mid-infrared spectroscopy ({MIR}) coupled with random forest ({RF}) for the quantitative analysis of soil {pH}",
+journal  ="Journal of Analytical Atomic Spectrometry",
+year  ="2021",
+volume  ="36",
+number  ="5",
+pages  ="1084-1092",
+doi  ="10.1039/D0JA00524J",
+url  ="http://dx.doi.org/10.1039/D0JA00524J",
+}
+
+
+// tcc_random_forest -> nao sei se vale a pena citar
+@mastersthesis{targino,
+  author  = {A. G. V. Targino},
+  title   = {Random forest para a classifica{\c{c}}{\~a}o de espectros {LIBS}: t{\'e}cnicas de normaliza{\c{c}}{\~a}o e sele{\c{c}}{\~a}o de vari{\'a}veis},
+  school  = {Funda{\c{c}}{\~a}o Universidade Federal de Mato Grosso do Sul},
+  year    = {2024},
+}
+
+% Gaudiuso
+@Article{gaudiuso2010,
+AUTHOR = {Gaudiuso, Rosalba and Dell’Aglio, Marcella and Pascale, Olga De and Senesi, Giorgio S. and Giacomo, Alessandro De},
+TITLE = {Laser Induced Breakdown Spectroscopy for Elemental Analysis in Environmental, Cultural Heritage and Space Applications: A Review of Methods and Results},
+JOURNAL = {Sensors},
+VOLUME = {10},
+YEAR = {2010},
+NUMBER = {8},
+PAGES = {7434--7468},
+URL = {https://www.mdpi.com/1424-8220/10/8/7434},
+PubMedID = {22163611},
+ISSN = {1424-8220},
+DOI = {10.3390/s100807434}
+}
+
+//tcc_minerais -> nao sei se vale a pena citar
+
+@article{Alessandra&Gustavo,
+title = {Machine learning-supported laser-induced breakdown spectroscopy for the characterization and differentiation of Arabica and Robusta coffee varieties},
+journal = {Microchemical Journal},
+volume = {224},
+pages = {117769},
+year = {2026},
+issn = {0026-265X},
+doi = {https://doi.org/10.1016/j.microc.2026.117769},
+url = {https://www.sciencedirect.com/science/article/pii/S0026265X26009719},
+author = {de Souza Teixeira, Alessandra and Gustavo Pontes and Ricardo Schneider and Cleverson Busso and Kondo, Jorge D. M. and Andressa Moreira {de Souza} and Otniel Freitas-Silva and Giorgio S. Senesi and Gustavo Nicolodelli},
+keywords = {Laser-induced breakdown spectroscopy ({LIBS}), Multivariate analysis, Machine learning, Arabica–Robusta classification},
+}
+
+@article{SILVA201729,
+title = {Potential of Laser Induced Breakdown Spectroscopy for analyzing the quality of unroasted and ground coffee},
+journal = {Spectrochimica Acta Part B: Atomic Spectroscopy},
+volume = {135},
+pages = {29-33},
+year = {2017},
+issn = {0584-8547},
+doi = {https://doi.org/10.1016/j.sab.2017.06.015},
+url = {https://www.sciencedirect.com/science/article/pii/S0584854716302099},
+author = {Tiago Varão Silva and Silviane Zanni Hubinger and José Anchieta {Gomes Neto} and Débora Marcondes Bastos Pereira Milori and Ednaldo José Ferreira and Edilene Cristina Ferreira},
+keywords = {Coffee global quality, BGS, Classes discrimination, NIRS, LIBS},
+
+}
+
+@article{ReviewPreprocessing,
+title = {A review on spectral data preprocessing techniques for machine learning and quantitative analysis},
+journal = {iScience},
+volume = {28},
+number = {7},
+pages = {112759},
+year = {2025},
+issn = {2589-0042},
+doi = {https://doi.org/10.1016/j.isci.2025.112759},
+url = {https://www.sciencedirect.com/science/article/pii/S258900422501020X},
+author = {Chunsheng Yan},
+keywords = {Physics, Computer science, Engineering},
+
+}
+
+@ARTICLE{SavGol,
+  author={Schafer, Ronald W.},
+  journal={IEEE Signal Processing Magazine}, 
+  title={What Is a {Savitzky-Golay} Filter? [Lecture Notes]}, 
+  year={2011},
+  volume={28},
+  number={4},
+  pages={111-117},
+  keywords={Polynomials;Finite impulse response filter;Approximation methods;Smoothing methods;Cutoff frequency;Filters},
+  doi={10.1109/MSP.2011.941097}
+}
+
+@article{StandardScaler,
+  title={Effect of feature scaling pre-processing techniques on machine learning algorithms to predict particulate matter concentration for {Gandhinagar, Gujarat, India}},
+  author={Thakker, Zalak L and Buch, Sanjay H},
+  journal={International Journal of Scientific Research in Science and Technology},
+  volume={11},
+  number={1},
+  pages={410--419},
+  year={2024}
+}
+
+@article{SNV,
+title = {Evaluation of the standard normal variate method for Laser-Induced Breakdown Spectroscopy data treatment applied to the discrimination of painting layers},
+journal = {Spectrochimica Acta Part B: Atomic Spectroscopy},
+volume = {114},
+pages = {38-45},
+year = {2015},
+issn = {0584-8547},
+doi = {https://doi.org/10.1016/j.sab.2015.09.022},
+url = {https://www.sciencedirect.com/science/article/pii/S0584854715002359},
+author = {D. Syvilay and N. Wilkie-Chancellier and B. Trichereau and A. Texier and L. Martinez and S. Serfaty and V. Detalle},
+keywords = {LIBS, SNV, Cultural heritage, In-situ, Stratigraphy},
+
+}
+
+@article{asls,
+title = {Asymmetric least squares for multiple spectra baseline correction},
+journal = {Analytica Chimica Acta},
+volume = {683},
+number = {1},
+pages = {63-68},
+year = {2010},
+issn = {0003-2670},
+doi = {https://doi.org/10.1016/j.aca.2010.08.033},
+url = {https://www.sciencedirect.com/science/article/pii/S0003267010010627},
+author = {Jiangtao Peng and Silong Peng and An Jiang and Jiping Wei and Changwen Li and Jie Tan},
+keywords = {Asymmetric least squares, Multiple spectra baseline correction, Relaxation factor},
+}
+
+
+@article{ML,
+title = {Machine learning spectroscopy to advance computation and analysis},
+journal = {Chemical Science},
+volume = {16},
+number = {46},
+pages = {21660-21676},
+year = {2025},
+issn = {2041-6520},
+doi = {https://doi.org/10.1039/d5sc05628d},
+url = {https://www.sciencedirect.com/science/article/pii/S2041652025017444},
+author = {Julia Westermayr and P. Marquetand},
+}
+
+@INPROCEEDINGS{SVM,
+  author={Somvanshi, Madan and Chavan, Pranjali and Tambade, Shital and Shinde, S. V.},
+  booktitle={2016 International Conference on Computing Communication Control and automation (ICCUBEA)}, 
+  address={Pune},
+  publisher={IEEE},
+  title={A review of machine learning techniques using decision tree and support vector machine}, 
+  year={2016},
+  
+  pages={1-7},
+  keywords={Decision trees;Classification algorithms;Support vector machines;Machine learning algorithms;Data mining;Databases;Supervised learning;classification;machine learning;decision tree;id3;support vector machine;kernel},
+  doi={10.1109/ICCUBEA.2016.7860040}
+}
+
+@article{RF,
+title = {Random forest in remote sensing: A review of applications and future directions},
+journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+volume = {114},
+pages = {24-31},
+year = {2016},
+issn = {0924-2716},
+doi = {https://doi.org/10.1016/j.isprsjprs.2016.01.011},
+url = {https://www.sciencedirect.com/science/article/pii/S0924271616000265},
+author = {Mariana Belgiu and Lucian Dr{\u{a}}gu{\c{t}}},
+keywords = {Random forest, Supervised classifier, Ensemble classifier, Review, Feature selection},
+}
+
+@mastersthesis{PLS-DA,
+  author       = {Santana, Felipe Bachion},
+  title        = {Uso de espectroscopia no infravermelho médio e análise discriminante por quadrados mínimos parciais na determinação de adulterações em óleos de andiroba, prímula e rosa mosqueta},
+  school       = {Universidade Federal de Uberlândia},
+  type         = {Mestrado},
+  year         = {2015},
+  address      = {Uberlândia},
+  pages        = {78},
+  advisor      = {Borges Neto, Waldomiro},
+  committee    = {Eiras, Sebastiao de Paula and Ferreira, Ernesto Correa},
+  doi          = {10.14393/ufu.di.2015.348},
+  url          = {https://repositorio.ufu.br/handle/123456789/17445}
+}
+
+
+@article{kfold,
+title = {Intelligent identification of effective reservoirs based on the random forest classification model},
+journal = {Journal of Hydrology},
+volume = {591},
+pages = {125324},
+year = {2020},
+issn = {0022-1694},
+doi = {https://doi.org/10.1016/j.jhydrol.2020.125324},
+url = {https://www.sciencedirect.com/science/article/pii/S0022169420307848},
+author = {Jieyu Li and Ping-an Zhong and Minzhi Yang and Feilin Zhu and Juan Chen and Weifeng Liu and Sunyu Xu},
+keywords = {Multi-reservoir system, Flood control operation, Effective reservoir identification, Classification algorithm, Random forest},
+}
+
+@article{groupkfold,
+    author = {Palme, Johannes and Hochreiter, Sepp and Bodenhofer, Ulrich},
+    title = {KeBABS: an R package for kernel-based analysis of biological sequences},
+    journal = {Bioinformatics},
+    volume = {31},
+    number = {15},
+    pages = {2574-2576},
+    year = {2015},
+    month = {08},
+    issn = {1367-4803},
+    doi = {10.1093/bioinformatics/btv176},
+    url = {https://doi.org/10.1093/bioinformatics/btv176},
+    eprint = {https://academic.oup.com/bioinformatics/article-pdf/31/15/2574/50306930/bioinformatics_31_15_2574.pdf},
+}
+
+@misc{theoryoverfittingcrossvalidation,
+      title={The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial}, 
+      author={Benyamin Ghojogh and Mark Crowley},
+      year={2023},
+      eprint={1905.12787},
+      archivePrefix={arXiv},
+      primaryClass={stat.ML},
+      url={https://arxiv.org/abs/1905.12787}, 
+}
+
+@article{Overfitting,
+author = {Aoife Gowen and James Burger and Carlos Esquerre and Gerry Downey and Colm O'Donnell},
+title ={Near Infrared Hyperspectral Image Regression: On the Use of Prediction Maps as a Tool for Detecting Model Overfitting},
+journal = {Journal of Near Infrared Spectroscopy},
+volume = {22},
+number = {4},
+pages = {261-270},
+year = {2014},
+doi = {10.1255/jnirs.1114},
+URL = {https://doi.org/10.1255/jnirs.1114},
+eprint = {https://doi.org/10.1255/jnirs.1114}
+}
+
+@ARTICLE{metricadesempenho,
+  author={Safavian, S.R. and Landgrebe, D.},
+  journal={IEEE Transactions on Systems, Man, and Cybernetics}, 
+  title={A survey of decision tree classifier methodology}, 
+  year={1991},
+  volume={21},
+  number={3},
+  pages={660-674},
+  keywords={Decision trees;Classification tree analysis;System testing;Integrated circuit testing;Performance analysis;Training data},
+  doi={10.1109/21.97458}
+}
+
+@article{savGol_snv,
+author = {Tom Fearn},
+title ={The Interaction between Standard Normal Variate and Derivatives},
+
+journal = {NIR news},
+volume = {19},
+number = {7},
+pages = {16-17},
+year = {2008},
+doi = {10.1255/nirn.1098},
+URL = { 
+        https://doi.org/10.1255/nirn.1098
+},
+eprint = { 
+        https://doi.org/10.1255/nirn.1098
+}
+}
+
+
+@article{sgkf_1,
+author = {Tougui, Ilias and Jilbab, Abdelilah and {\relax El Mhamdi}, Jamal},
+title = {Impact of the Choice of Cross-Validation Techniques on the Results of Machine Learning-Based Diagnostic Applications},
+journal = {Healthcare Informatics Research},
+volume = {27},
+number = {3},
+pages = {189-199},
+year = {2021},
+doi = {10.4258/hir.2021.27.3.189},
+
+URL = {http://e-hir.org/journal/view.php?number=1078},
+eprint = {http://e-hir.org/journal/view.php?number=1078}
+}
+
+@article{sgkf_2,
+    author  = {Huang, Lianting and Zhao, Xiangyu and Tian, Yudong and Shao, Jingzhu and Liu, Gang and Wu, Chongzhao},
+    title   = {Multimodal diagnostic network integrating infrared and mass spectra for lung cancer},
+    journal = {Biomedical Optics Express},
+    address = {Washington, DC},
+    volume  = {17},
+    number  = {6},
+    pages   = {3152--3166},
+    year    = {2026},
+    month   = jun,
+    doi     = {10.1364/BOE.590716},
+    url = {https://doi.org/10.1364/BOE.590716}
+}
+
+@ARTICLE{sgkf_3,
+    
+AUTHOR={Kumar, Daya  and Narayan, Apurva  and Lalgudi Ganesan, Saptharishi },
+           
+TITLE={An {EEG}-based machine learning framework for diagnosing acute sleep deprivation},
+          
+JOURNAL={Frontiers in Physiology},
+          
+VOLUME={16},
+  PAGES={1668129},
+  
+YEAR={2025},
+  
+URL={https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1668129},
+  
+DOI={10.3389/fphys.2025.1668129},
+  
+ISSN={1664-042X},
+}
+
+@article{spies2025performance,
+    author = {Spies, Nicholas C and Ng, David P},
+    title = {Performance metrics for machine learning solutions in laboratory medicine},
+    journal = {Laboratory Medicine},
+    volume = {56},
+    number = {6},
+    pages = {597-607},
+    year = {2025},
+    month = nov,
+    abstract = {Machine learning–based solutions to laboratory medicine problems have become commonplace in literature, but real-world implementations remain rare, in no small part because of the substantial investment required to incorporate such solutions into routine clinical care. A crucial step in advancing a machine learning solution from proof of concept into clinical application is a robust and comprehensive evaluation of its performance. In this review, we discuss the common methods, best practices, and potential pitfalls in evaluating machine learning–based solutions to clinical laboratory problems.},
+    issn = {1943-7730},
+    doi = {10.1093/labmed/lmaf013},
+    url = {https://doi.org/10.1093/labmed/lmaf013},
+    eprint = {https://academic.oup.com/labmed/article-pdf/56/6/597/63484609/lmaf013.pdf},
+}
+
+@article{martin1999,
+  author  = {Mart{\'\i}n, M. J. and Pablos, F. and Gonz{\'a}lez, A. G.},
+  title   = {Characterization of arabica and robusta roasted coffee varieties and mixture resolution according to their metal content},
+  journal = {Food Chemistry},
+  volume  = {66},
+  number  = {3},
+  pages   = {365--370},
+  year    = {1999},
+  doi = {https://doi.org/10.1016/S0308-8146(99)00092-8},
+  url = {https://www.sciencedirect.com/science/article/pii/S0308814699000928},
+}
+
+@misc{portaria570,
+  author       = {{BRASIL. Ministério da Agricultura, Pecuária e Abastecimento}},
+  title        = {Portaria SDA nº 570, de 9 de maio de 2022. Estabelece o padrão oficial de classificação do café torrado},
+  howpublished = {Diário Oficial da União, Brasília, DF, 11 maio 2022},
+  year         = {2022},
+}
+
+@misc{embrapa2024,
+  author       = {{EMBRAPA}},
+  title        = {Produção mundial de café para safra 2023-2024 totaliza 171,4 milhões de sacas de 60kg},
+  howpublished = {Embrapa Café, Brasília, DF},
+  year         = {2024},
+  url          = {https://www.embrapa.br/busca-de-noticias/-/noticia/88547345/producao-mundial-de-cafe-para-safra-2023-2024-totaliza-1714-milhoes-de-sacas-de-60kg},
+  urlaccessdate = {29 nov. 2026},
+}
+
+@article{varma2006,
+  author  = {Varma, Sudhir and Simon, Richard},
+  title   = {Bias in error estimation when using cross-validation for model selection},
+  journal = {BMC Bioinformatics},
+  volume  = {7},
+  number  = {1},
+  pages   = {91},
+  year    = {2006},
+  issn    = {1471-2105},
+  doi     = {10.1186/1471-2105-7-91},
+  url     = {https://doi.org/10.1186/1471-2105-7-91}
+}
+
+@article{cawley2010,
+  author  = {Cawley, Gavin C. and Talbot, Nicola L. C.},
+  title   = {On over-fitting in model selection and subsequent selection bias in performance evaluation},
+  journal = {Journal of Machine Learning Research},
+  volume  = {11},
+  pages   = {2079--2107},
+  month   = aug,
+  year    = {2010},
+  issn    = {1532-4435}
+}
+
+@inproceedings{brodersen2010,
+  author    = {Brodersen, Kay Henning and Ong, Cheng Soon and Stephan, Klaas Enno and Buhmann, Joachim M.},
+  title     = {The balanced accuracy and its posterior distribution},
+  booktitle = {2010 20th International Conference on Pattern Recognition},
+  address   = {Istanbul},
+  publisher = {IEEE},
+  pages     = {3121--3124},
+  year      = {2010},
+  doi       = {10.1109/ICPR.2010.764}
+}
+
+@article{cortes1995,
+  author  = {Cortes, Corinna and Vapnik, Vladimir},
+  title   = {Support-vector networks},
+  journal = {Machine Learning},
+  volume  = {20},
+  number  = {3},
+  pages   = {273--297},
+  year    = {1995},
+  doi     = {10.1007/BF00994018}
+}
+
+@article{pedregosa2011,
+  author  = {Pedregosa, F. and Varoquaux, G. and Gramfort, A. and Michel, V. and Thirion, B. and Grisel, O. and Blondel, M. and Prettenhofer, P. and Weiss, R. and Dubourg, V. and Vanderplas, J. and Passos, A. and Cournapeau, D. and Brucher, M. and Perrot, M. and Duchesnay, E.},
+  title   = {Scikit-learn: Machine Learning in {P}ython},
+  journal = {Journal of Machine Learning Research},
+  volume  = {12},
+  pages   = {2825--2830},
+  year    = {2011}
+}
+
+
+@article{breiman2001,
+  author  = {Breiman, Leo},
+  title   = {Random forests},
+  journal = {Machine Learning},
+  volume  = {45},
+  number  = {1},
+  pages   = {5--32},
+  year    = {2001},
+  doi     = {10.1023/A:1010933404324},
+  url = {https://doi.org/10.1023/A:1010933404324}
+}
+
+
+@article{probst2019,
+author = {Probst, Philipp and Wright, Marvin N. and Boulesteix, Anne-Laure},
+title = {Hyperparameters and tuning strategies for random forest},
+journal = {WIREs Data Mining and Knowledge Discovery},
+volume = {9},
+number = {3},
+pages = {e1301},
+keywords = {ensemble, literature review, out-of-bag, performance evaluation, ranger, sequential model-based optimization, tuning parameter},
+doi = {https://doi.org/10.1002/widm.1301},
+url = {https://wires.onlinelibrary.wiley.com/doi/abs/10.1002/widm.1301},
+eprint = {https://wires.onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1301},
+
+year = {2019}
+}
+
+
+
+@book{hsu2003,
+  author      = {Hsu, Chih-Wei and Chang, Chih-Chung and Lin, Chih-Jen},
+  title       = {A practical guide to support vector classification},
+  publisher   = {Department of Computer Science, National Taiwan University},
+  address     = {Taipei},
+  year        = {2003},
+  url = {https://www.ee.columbia.edu/~sfchang/course/spr/papers/svm-practical-guide.pdf}
+}
+
